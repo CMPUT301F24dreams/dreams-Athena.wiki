@@ -9,14 +9,20 @@
 
 ## Project Part 2 roles
 
-Eric Jiang: Story Board
+Eric Jiang: 
+Story Board
 
-Sean Carson: Object orientated analysis (tentative)
+Sean Carson: 
+Object orientated analysis (tentative)
 
-Daman Singh Batra: Object orientated analysis
+Daman Singh Batra: 
+Object orientated analysis
 
-Roger Chau: Story board
+Roger Chau: 
+Story board
 
-David Gong: Story board
+David Gong: 
+Story board
 
-Ahmed Shittu: Backlog
+Ahmed Shittu:
+Backlog
