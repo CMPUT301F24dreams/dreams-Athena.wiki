@@ -11,18 +11,18 @@
 
 ### Eric Jiang
 Story Board
-***
+
 ### Sean Carson
 Object orientated analysis (tentative)
-***
+
 ### Daman Singh Batra
 Object orientated analysis
-***
+
 ### Roger Chau
 Story board
-***
+
 ### David Gong 
 Story board
-***
+
 ### Ahmed Shittu
 Backlog
