@@ -5,5 +5,6 @@
 
 ### Group meeting notes
 * Assigned group member tasks
+* * 
 * Figured out schedules
 * Figure out questions to ask TA
