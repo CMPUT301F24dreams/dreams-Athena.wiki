@@ -9,7 +9,7 @@
 
 ## Project Part 2 roles
 
-Eric Jiang: 
+Eric Jiang:
 Story Board
 
 Sean Carson: 
