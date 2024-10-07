@@ -9,4 +9,4 @@
   * Ahmed is doing Backlog
   * Carson and Daman are doing CRC cards
 * Figured out schedules
-* Figure out questions to ask TA
+* Figured out questions to ask TA
