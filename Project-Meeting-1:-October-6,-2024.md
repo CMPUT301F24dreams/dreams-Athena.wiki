@@ -5,6 +5,8 @@
 
 ### Group meeting notes
 * Assigned group member tasks
-* * 
+  * Eric, David, Roger is doing storyboard
+  * Ahmed is doing Backlog
+  * Carson and Daman are doing CRC cards
 * Figured out schedules
 * Figure out questions to ask TA
