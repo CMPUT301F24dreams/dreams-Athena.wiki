@@ -21,7 +21,7 @@
 **Roger Chau**
 * Story board
 
-**David Gong **
+**David Gong**
 * Story board
 
 **Ahmed Shittu**
