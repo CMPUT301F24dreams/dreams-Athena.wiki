@@ -16,7 +16,7 @@
 
 ### Work Distribution:
 
-**[User Interface Mockups and Storyboard Sequences:](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/User-Interface-Mockups)**
+**[User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/User-Interface-Mockups)**:
 - Eric Jiang
 - Roger Chau
 - David Gong
@@ -25,6 +25,6 @@
 - Daman Singh Batra
 - Sean Carson (tentative)
 
-**[Product Backlog:](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/Product-Backlog)**
+**[Product Backlog](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/Product-Backlog)**:
 - Ahmed Shittu
 
