@@ -8,3 +8,4 @@
   * Sean and Daman are doing CRC cards
 * Figured out schedules
 * Figured out questions to ask TA
+  * Story points
