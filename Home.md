@@ -6,3 +6,17 @@
 * Roger Chau - roger-chau
 * David Gong - disloyalfire
 * Ahmet Shittu - Ahmed-S7
+
+## Project Part 2 roles
+
+Eric Jiang:
+
+Sean Carson:
+
+Daman Singh Batra:
+
+Roger Chau:
+
+David Gong:
+
+Ahmed Shittu:
