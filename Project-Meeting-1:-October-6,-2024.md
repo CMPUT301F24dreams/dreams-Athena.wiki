@@ -1,6 +1,5 @@
 ### Attendance
-
-![Screenshot 2024-10-06 183054](https://github.com/user-attachments/assets/919afbc3-f5bd-4c32-8aee-a224084454fd)
+![Screenshot 2024-10-06 183350](https://github.com/user-attachments/assets/d17a87d6-8d7e-4158-a12b-8f2c86994f99)
 
 
 ### Group meeting notes
