@@ -5,8 +5,8 @@ The following represents a backlog of the Event Lottery Application. This backlo
 
 | User Story ID | Description                                                                                          | Story Points | Risk Level   |
 | ------------- | ---------------------------------------------------------------------------------------------------- | ------------ | ------------ |
-| US 01.01.01   | As an entrant, I want to join the waiting list for a specific event                                  |1              | medium            |
-| US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event                                  |  1             |   medium             |
+| US 01.01.01   | As an entrant, I want to join the waiting list for a specific event                                  |1              | high            |
+| US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event                                  |  1             |   high             |
 | US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app |  2            |  High            |
 | US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile |     1         | High             |
 | US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience                   |    2          |    low          |
