@@ -1,1 +1,4 @@
-something
+- discussed the project backlog 
+- discussed plan to work on the storyboard
+- cleared up questions about the backlog definitions
+- received advice on order of user story implementation
