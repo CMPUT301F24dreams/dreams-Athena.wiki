@@ -9,9 +9,9 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event                                  |  1             |   high             |
 | US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app |  2            |  High            |
 | US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile |     1         | medium             |
-| US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience                   |    2          |    low          |
-| US 01.03.02   | As an entrant I want remove profile picture if need be                                               |   2           | low             |
-| US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet. |    3          | low             |
+| US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience                   |    1          |    low          |
+| US 01.03.02   | As an entrant I want remove profile picture if need be                                               |   1           | low             |
+| US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet. |    2          | low             |
 | US 01.04.01   | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery) |      2        | low              |
 | US 01.04.02   | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery)    |      2        |   low           |
 | US 01.04.03   | As an entrant I want to opt out of receiving notifications from organizers and admin                 |       1       | low              |
