@@ -19,7 +19,7 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 01.05.02   | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event |    1          |              High |
 | US 01.05.03   | As an entrant I want to be able to decline an invitation when chosen to participate in an event       |      1        |   medium           |
 | US 01.06.01   | As an entrant I want to view event details within the app by scanning the promotional QR code         |      3        |  low            |
-| US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code                    |     5         |    low          |
+| US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code                    |     3         |    low          |
 | US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password |       2       |   low          |
 
 ## Role: Organizer
