@@ -23,10 +23,15 @@
 |-------------------------------------|-------------------------------|
 | Maintain a record of entrants who are enrolled in the event, those who have cancelled, and those on the waiting list| Event, Entrant, NotificationCentre, Organizer  |
 
-# Profile
+# UserProfile
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
 | Store entrant's personal information such as name, email, phone and profile picture | Entrant    |
+
+# FacilityProfile
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Store facility information, including location, events, photo | Organizer, Event    |
 
 # NotificationCentre
 | **Responsibilities**               | **Collaborators**            |
