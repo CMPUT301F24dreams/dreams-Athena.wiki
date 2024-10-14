@@ -16,7 +16,7 @@
 # Event
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
-| Store event and facility information including event posters, Provide event data through QR codes| Organizer, QRCode, Event, WaitingList    |
+| Store event and facility information including event posters, Provide event data through QR codes, allow entrants to register through the waiting list| Organizer, QRCode, Event, WaitingList    |
 
 # WaitingList
 | **Responsibilities**               | **Collaborators**            |
