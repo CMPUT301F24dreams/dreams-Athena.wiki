@@ -1,2 +1,2 @@
 ## User Storyboard
-![Model](https://github.com/user-attachments/assets/a4e72e88-57ce-4e94-bf77-bfbdf5c3b890)
+![User Storyboard](https://github.com/user-attachments/assets/b9478542-03d1-4e18-9de5-50c347344bf4)
