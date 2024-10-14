@@ -38,7 +38,7 @@
 |-------------------------------------|-------------------------------|
 | Generate QR codes for events, Provide event details upon QR code scan | Entrant, Event|
 
-# NotificationCentre
+# LotterySystem
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
 | Randomly select entrants from waiting list, Manage replacements when participant cancels  | Event, WaitingList, NotificationCentre |
