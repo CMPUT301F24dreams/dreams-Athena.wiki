@@ -13,13 +13,40 @@
 |-------------------------------------|-------------------------------|
 | Remove events, profiles, images, QR code data and facilities, Browse events, profiles, and images| Event, Profile    |
 
+# Event
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Store event and facility information including event posters, Provide event data through QR codes| Organizer, QRCode, Event, WaitingList    |
+
 # WaitingList
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
-| Remove events, profiles, images, QR code data and facilities, Browse events, profiles, and images| Event, Profile    |
+| Maintain a record of entrants who are enrolled in the event, those who have cancelled, and those on the waiting list Event, Entrant, NotificationCentre  |
 
-# Admin
+# Profile
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
-| Remove events, profiles, images, QR code data and facilities, Browse events, profiles, and images| Event, Profile    |
+| Store entrant's personal information such as name, email, phone and profile picture | Entrant    |
+
+# NotificationCentre
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Send notifications to entrants, Notify entrants about lottery outcomes | Entrant, WaitingList, Organizer, LotterySystem|
+
+# QRCode
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Generate QR codes for events, Provide event details upon QR code scan | Entrant, Event|
+
+# NotificationCentre
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Randomly select entrants from waiting list, Manage replacements when participant cancels  | Event, WaitingList, NotificationCentre |
+
+
+
+
+
+
+
 
