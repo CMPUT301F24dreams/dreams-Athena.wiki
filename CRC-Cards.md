@@ -21,7 +21,7 @@
 # WaitingList
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
-| Maintain a record of entrants who are enrolled in the event, those who have cancelled, and those on the waiting list| Event, Entrant, NotificationCentre  |
+| Maintain a record of entrants who are enrolled in the event, those who have cancelled, and those on the waiting list| Event, Entrant, NotificationCentre, Organizer  |
 
 # Profile
 | **Responsibilities**               | **Collaborators**            |
