@@ -1,29 +1,29 @@
 - ### CRC activities
-	- profile : extended by
+	- [Ahmed] profile : extended by
 		- user profile
 		- organizer profile
 		- admin profile
 			- all settings/editing done in one page
-	- event : extended by
+	- [Sean] event : extended by
 		- user event
 		- organizer event
 			- create event
 			- image upload
 		- admin event
-	- qr code activity
+	- [Ahmed] qr code activity
 		- scanner (user/organizer)
 		- generator (organizer)
 			- export to pdf/jpeg
 			- zebra crossing library
-	- registration page
+	- [Daman] registration page
 		- no login?
 		- app recognizes device id
 
 - ### CRC controllers
-	- dbcontroller
+	- [Daman] dbcontroller
 		- one for each specific document
-	- qr code
-	- waitlist
-	- user
-	- organizer
-	- admin
+	- [Ahmed] qr code
+	- [Ahmed] waitlist
+	- [Sean] user
+	- [Sean] organizer
+	- [Sean] admin
