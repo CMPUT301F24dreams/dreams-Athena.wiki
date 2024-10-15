@@ -1,4 +1,11 @@
-- ### CRC activities
+Attendance: perfect
+
+- Discussed current storyboard, divided up remaining CRC card work between members
+- Discussed the implementation of controllers in the CRC card model
+- Discussed the implementation of Activities in the CRC card model
+
+
+-### CRC activities
 	- [Ahmed] profile : extended by
 		- user profile
 		- organizer profile
