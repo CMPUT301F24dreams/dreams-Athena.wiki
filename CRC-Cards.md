@@ -160,6 +160,7 @@
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
 |adds/removes/updates members from the waiting list, notifies the DB to reflect the changes after doing so|WaitListDB, Waitlist|
+|displays a list of entrants inside of the waitlist| waitlist|
 
 ## WaitListDB
 | **Responsibilities**               | **Collaborators**            |
@@ -205,6 +206,7 @@
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
 | Holds image data of a generated QR code | |
+| Stores a list of the QR code hash data||
 
 ## QRCodeUserActivity
 | **Responsibilities**               | **Collaborators**            |
@@ -228,6 +230,10 @@
 ## QRCodeController
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
+|Adds the QR code hash data to the list of QRCode hash data, notifies the DB to be updated after doing so| QRCodeDb
+|Deletes QR code has data from the list of QRCode hash data, notifies the DB to be updated after doing so| QRCodeDb
+
+
 
 ## QRCodeDBConnector
 | **Responsibilities**               | **Collaborators**            |
