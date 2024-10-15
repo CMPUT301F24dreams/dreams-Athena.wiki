@@ -150,6 +150,21 @@
 |-------------------------------------|-------------------------------|
 | connects to the WaitList document in the Firebase database| WaitlistDB
 
+# RegistrationPage
+
+## RegistrationPageActivity
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Display a registration form for new users (name, email, phone, password, etc.).| User, Entrant|
+|  Handle registration logic and redirect to profile page upon successful registration.
+| RegistrationController|
+|Update user-entered values when users modify inputs in the form fields.| User|
+
+## RegistrationController
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Manage form validation, data submission, and interaction with the User model.| User|
+|Handle successful registration and user redirection to the profile page.| RegistrationPageActivity|
 
 # FacilityProfile
 | **Responsibilities**               | **Collaborators**            |
