@@ -16,15 +16,20 @@
 
 ### Work Distribution:
 
-**[User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/User-Interface-Mockups)**:
+**[Storyboard Sequences](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/User-Interface-Mockups)**:
 - Eric Jiang
 - Roger Chau
 - David Gong
+- team discussed after completion
+
+**[UI Interface Mockup]((https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/User-Interface-Mockups)**:
+- Ahmed Shittu
 
 **[CRC Cards](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/CRC-Cards)**:
 - Daman Singh Batra
 - Sean Carson
 - Ahmed Shittu
+- revisions by rest of team
 
 **[Product Backlog](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/Product-Backlog)**:
 - Ahmed Shittu
