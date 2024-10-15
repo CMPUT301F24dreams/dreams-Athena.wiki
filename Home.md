@@ -22,7 +22,7 @@
 - David Gong
 - team discussed after completion
 
-**[UI Interface Mockup]((https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/User-Interface-Mockups)**:
+**[UI Interface Mockup](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/User-Interface-Mockups)**:
 - Ahmed Shittu
 
 **[CRC Cards](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/CRC-Cards)**:
