@@ -10,9 +10,6 @@
 |-------------------------------------|-------------------------------|
 | Store the current user's personal information such as name, email, phone and profile picture | Entrant, Admin, Organizer |
 
-
-
-
 # User
 | **Responsibilities**      | **Collaborators**            |
 |---------------------------|------------------------------|
@@ -56,14 +53,34 @@
 ## Event
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
-| Store event and facility information including event posters, Provide event data through QR codes, allow entrants to register through the waiting list| Organizer, QRCode, Event, WaitingList    |
+| Store event and facility information including event posters | |
 
+## EventUserActivity
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Show event data to the user | EventController |
+| Allow entrants to register into the waiting list | WaitlistController |
+| Allow selected entrants to accept an event invitation | Event |
+| | LotterySystem |
+
+## EventOrganizerActivity
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Show event data to the organizer | EventController |
+| Allow organizer to create/edit events | |
+| Allow organizer to access the QR code generator for this event | QRCode |
+| | |
 
 ## EventController
 | **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Add event data to 
 
 ## EventDB
 | **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| CRUD events in the Firebase database | EventController |
+| | Event |
 
 # WaitList
 
@@ -106,7 +123,19 @@
 ## QRCode
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
-| Generate QR codes for events, Provide event details upon QR code scan | Entrant, Event|
+| Holds image data of a generated QR code | |
+
+## QRCodeUserActivity
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Allow user to scan a QR code | EntrantActivity |
+| Redirect user to event activity page on successful scan | EventUserActivity |
+
+## QRCodeOrganizerActivity
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Generate QR codes for events | EventOrganizerActivity |
+| Store generated QR codes in the QR code database | QRCodeController |
 
 ## QRCodeDB
 | **Responsibilities**               | **Collaborators**            |
@@ -115,10 +144,14 @@
 |adds newly created QR code hash data to the respective Firebase database document| QRCode, QRCodeController
 |deletes QR code hashed data from the respective Firebase database document| QRCodeController
 
+## QRCodeController
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+
 ## QRCodeDBConnector
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
-| connects to the QR Code document in the Firebase database| QRCodeDb
+| connects to the QR Code document in the Firebase database| QRCodeDb |
 
 
 # LotterySystem
