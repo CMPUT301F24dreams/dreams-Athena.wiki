@@ -24,6 +24,7 @@
 **[CRC Cards](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/CRC-Cards)**:
 - Daman Singh Batra
 - Sean Carson
+- Ahmed Shittu
 
 **[Product Backlog](https://github.com/CMPUT301F24dreams/dreams-Athena/wiki/Product-Backlog)**:
 - Ahmed Shittu
