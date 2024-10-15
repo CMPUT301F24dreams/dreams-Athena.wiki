@@ -156,8 +156,7 @@
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
 | Display a registration form for new users (name, email, phone, password, etc.).| User, Entrant|
-|  Handle registration logic and redirect to profile page upon successful registration.
-| RegistrationController|
+|  Handle registration logic and redirect to profile page upon successful registration.| RegistrationController|
 |Update user-entered values when users modify inputs in the form fields.| User|
 
 ## RegistrationController
