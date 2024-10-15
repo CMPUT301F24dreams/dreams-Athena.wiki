@@ -60,6 +60,7 @@
 | Tell Entrant and EntrantList about updates/changes | |
 | Accept notification data from NotificationCentre, send to entrant | |
 | Send entrant data to waitlist upon registration | |
+| Handle database interactions for entrant documents. | EntrantDBConnector |
 
 ## OrganizerController
 | **Responsibilities**               | **Collaborators**            |
@@ -71,6 +72,7 @@
 | Update ProfileDB with new data from OrganizerList | |
 | Tell Organizer and OrganizerList about updates/changes | |
 | Send organizer data\image uploads to event controller | |
+| Handle database interactions for organizer documents.| OrganizerDBConnector|
 
 ## AdministratorController
 | **Responsibilities**               | **Collaborators**            |
@@ -81,6 +83,28 @@
 | Send updated admin data from AdminList to ProfileDB | |
 | Update ProfileDB with new data from AdminList | |
 | Tell admin and AdminList about updates/changes | |
+| Handle database interactions for admin documents.| AdminDBConnector|
+
+##DBController
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Manage database interactions for specific documents (Entrant, Organizer, Admin). | EntrantController, OrganizerController, AdminController|
+
+##EntrantDBConnector
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Connects to the Entrant documents in the Firebase database. | EntrantController|
+
+##OrganizerDBConnector
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Connects to the Organizer documents in the Firebase database. | OrganizerController|
+
+##AdminDBConnector
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Connects to the Admin documents in the Firebase database. | AdminController|
+
 
 # Event
 
