@@ -47,6 +47,40 @@
 | Browse events, profiles, and images| Event, Profile
 | extends the User class| User|
 
+# User Controllers
+
+## EntrantController
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Store a list of all entrants in EntrantList | ProfileDB |
+| Get all entrant profile data from ProfileDB | NotificationCentre |
+| Tell ProfileDB to delete an entrant | WaitlistController |
+| Send updated entrant data from EntrantList to ProfileDB | |
+| Update ProfileDB with new data from EntrantList | |
+| Tell Entrant and EntrantList about updates/changes | |
+| Accept notification data from NotificationCentre, send to entrant | |
+| Send entrant data to waitlist upon registration | |
+
+## OrganizerController
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Store a list of all organizers in OrganizerList | ProfileDB |
+| Get all organizer profile data from ProfileDB | EventController |
+| Tell ProfileDB to delete an organizer | |
+| Send updated organizer data from OrganizerList to ProfileDB | |
+| Update ProfileDB with new data from OrganizerList | |
+| Tell Organizer and OrganizerList about updates/changes | |
+| Send organizer data\image uploads to event controller | |
+
+## AdministratorController
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Store a list of all admins in AdminList | ProfileDB |
+| Get all admin profile data from ProfileDB | |
+| Tell ProfileDB to delete an admin | |
+| Send updated admin data from AdminList to ProfileDB | |
+| Update ProfileDB with new data from AdminList | |
+| Tell admin and AdminList about updates/changes | |
 
 # Event
 
@@ -69,12 +103,21 @@
 | Show event data to the organizer | EventController |
 | Allow organizer to create/edit events | |
 | Allow organizer to access the QR code generator for this event | QRCode |
-| | |
 
 ## EventController
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
-| Add event data to 
+| Store a list of all events in EventList | EventDB |
+| Get all event data from EventDB | EventUserActivity |
+| Tell EventDB to delete an event | EventOrganizerActivity |
+| Send updated event data from EventList to EventDB | Event |
+| Update EventDB with new data from EventList | |
+| Tell Event and EventList about updates/changes | |
+
+## EventDBConnector
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Connects to the EventDB Firebase database | EventDB |
 
 ## EventDB
 | **Responsibilities**               | **Collaborators**            |
