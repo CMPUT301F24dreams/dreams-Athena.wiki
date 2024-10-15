@@ -85,22 +85,22 @@
 | Tell admin and AdminList about updates/changes | |
 | Handle database interactions for admin documents.| AdminDBConnector|
 
-##DBController
+## DBController
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
 | Manage database interactions for specific documents (Entrant, Organizer, Admin). | EntrantController, OrganizerController, AdminController|
 
-##EntrantDBConnector
+## EntrantDBConnector
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
 | Connects to the Entrant documents in the Firebase database. | EntrantController|
 
-##OrganizerDBConnector
+## OrganizerDBConnector
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
 | Connects to the Organizer documents in the Firebase database. | OrganizerController|
 
-##AdminDBConnector
+## AdminDBConnector
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
 | Connects to the Admin documents in the Firebase database. | AdminController|
