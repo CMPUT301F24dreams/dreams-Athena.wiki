@@ -74,7 +74,7 @@
 | Send organizer data\image uploads to event controller | |
 | Handle database interactions for organizer documents.| OrganizerDBConnector|
 
-## AdministratorController
+## AdminController
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
 | Store a list of all admins in AdminList | ProfileDB |
