@@ -35,3 +35,14 @@
 - Ahmed Shittu
 - revisions by rest of team
 
+## Project Part 3
+Database and functionalities
+- Daman Singh Batra
+
+UI stuffs and functionalities
+- Ahmed Shittu
+- Eric Jiang
+
+Tests and funtionalities
+- Roger Chau 
+- David Gong
