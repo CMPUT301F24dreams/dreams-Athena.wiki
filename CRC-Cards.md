@@ -49,6 +49,12 @@
 
 # User Controllers
 
+## MainController
+| **Responsibilities**               | **Collaborators**            |
+|-------------------------------------|-------------------------------|
+| Communicate with all other controllers | Other Controllers |
+| Send requests out to other controllers | |
+
 ## EntrantController
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
