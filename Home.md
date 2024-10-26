@@ -36,13 +36,14 @@
 - revisions by rest of team
 
 ## Project Part 3
-Database and functionalities
+Database and Functionalities
 - Daman Singh Batra
+- Roger Chau (Firebase Rules and Security)
 
-UI stuffs and functionalities
+UI stuffs and Functionalities
 - Ahmed Shittu
 - Eric Jiang
 
-Tests and funtionalities
-- Roger Chau 
+Tests and Functionalities
+- Roger Chau (QR Code)
 - David Gong
