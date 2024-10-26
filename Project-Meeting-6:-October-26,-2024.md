@@ -1,5 +1,5 @@
 What we spoke about in today's meeting:
-# **Project Structure and Functionalities **
+# Project Structure and Functionalities 
 
 **Folder Cleanup**
 - Database connections and controllers should be merged, they handle the same thing.
@@ -15,7 +15,7 @@ What we spoke about in today's meeting:
 **Roles**
 - Users will be a superclass of entrant, admin and organizer, holding common fields such as name, phone-number, or whatever else.
 
-# **Progress Updates**
+# Progress Updates
 
 **Ahmed and Eric**:
 - They have implemented profiles I believe, correct me if I am incorrect.
