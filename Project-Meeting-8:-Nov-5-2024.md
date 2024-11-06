@@ -14,16 +14,16 @@
 
 * Ahmed
   * Help David with UI (organizer features primarily)
-  * QR code testing
 
 * Roger
   * Database interactions for profile, sign up (not profile picture)
+  * Finish QR code hashing
 
 * Daman
-  * Profile picture database and implementation
+  * Profile picture database and implementation (Database, generate the profile picture and database interactions for it)
 
 * Eric
-  * Profile picture database and implementation
+  * Profile picture database and implementation (Delete pfp, edit pfp)
 
 * Sean
-  * 
+  * Notifications (database, logic)
