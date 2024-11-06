@@ -8,22 +8,22 @@
 
 ### Who is doing what
 * David
- * Ui for accepting UI
- * Finish up event related things
- * Help Roger with Database related things
+  * Ui for accepting UI
+  * Finish up event related things
+  * Help Roger with Database related things
 
 * Ahmed
- * Help David with UI (organizer features primarily)
- * QR code testing
+  * Help David with UI (organizer features primarily)
+  * QR code testing
 
 * Roger
- * Database interactions for profile, sign up (not profile picture)
+  * Database interactions for profile, sign up (not profile picture)
 
 * Daman
- * Profile picture database and implementation
+  * Profile picture database and implementation
 
 * Eric
- * Profile picture database and implementation
+  * Profile picture database and implementation
 
 * Sean
- * 
+  * 
