@@ -3,4 +3,4 @@
 * Set a group due date (Finish code by Wednesday)
 * Discussed how to finish last couple of user stories
 * Couple of plans for the future
-* * Update story board and UI mockup
+  * Update story board and UI mockup
