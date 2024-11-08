@@ -61,8 +61,8 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | User Story ID | Description                                                               | Implementation |
 | ------------- | --------------------------------------------------------------------------| -------------------------------------------------------|
 | US 01.01.01   | As an entrant, I want to join the waiting list for a specific event  | Users can scan a QR code that will take them to a page that will allow them to join a waitlist for the lottery system
-| US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event                                  |          
-| US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app|
+| US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event| Users can click on an event and can press the leave button          
+| US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app| Upon a brand new device ID, users will be given a page to enter all their information
 | US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile 
 | US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience
 | US 01.03.02   |As an entrant I want remove profile picture if need be
