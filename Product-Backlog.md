@@ -105,10 +105,10 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | User Story ID | Description                                                                                          |  Implementation |
 | ------------- | ---------------------------------------------------------------------------------------------------- | ------------ |
 | US 03.01.01   | As an administrator, I want to be able to remove events                                               | When an admin logs in, they will have a drawer that contains all the functions they may need such as the remove events, to browse images, to remove facilities
-| US 03.02.01   | As an administrator, I want to be able to remove profiles                                             |
-| US 03.03.01   | As an administrator, I want to be able to remove images                                               | 
-| US 03.03.02   | As an administrator, I want to be able to remove hashed QR code data                                  | 
-| US 03.04.01   | As an administrator, I want to be able to browse events                                               | 
-| US 03.05.01   | As an administrator, I want to be able to browse profiles                                             | 
-| US 03.06.01   | As an administrator, I want to be able to browse images                                               |  
-| US 03.07.01   | As an administrator I want to remove facilities that violate app policy                               |  
+| US 03.02.01   | As an administrator, I want to be able to remove profiles                                             | Above
+| US 03.03.01   | As an administrator, I want to be able to remove images                                               | Above 
+| US 03.03.02   | As an administrator, I want to be able to remove hashed QR code data                                  |  Above
+| US 03.04.01   | As an administrator, I want to be able to browse events                                               |  Above
+| US 03.05.01   | As an administrator, I want to be able to browse profiles                                             |  Above
+| US 03.06.01   | As an administrator, I want to be able to browse images                                               |   Above
+| US 03.07.01   | As an administrator I want to remove facilities that violate app policy                               |   Above
