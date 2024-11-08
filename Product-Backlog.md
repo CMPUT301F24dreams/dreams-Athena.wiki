@@ -76,3 +76,4 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 01.06.01   | As an entrant I want to view event details within the app by scanning the promotional QR code         
 | US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code                    
 | US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password 
+-----------------------------------------------------------------------------------------------------------------------------
