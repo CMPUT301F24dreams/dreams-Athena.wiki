@@ -58,6 +58,7 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 03.07.01   | As an administrator I want to remove facilities that violate app policy                               |        3      |        high      |
 
 ## Implementation
+### User
 | User Story ID | Description                                                               | Implementation |
 | ------------- | --------------------------------------------------------------------------| -------------------------------------------------------|
 | US 01.01.01   | As an entrant, I want to join the waiting list for a specific event  | Users can scan a QR code that will take them to a page that will allow them to join a waitlist for the lottery system
@@ -76,6 +77,8 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 01.06.01   | As an entrant I want to view event details within the app by scanning the promotional QR code| A QR code will be linked to an events page that display the details of the event         
 | US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code| When Users scan a QR code, a event page with a join waitlist button will appear alongside event details                    
 | US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password| A device ID will be taken the first time a user opens the app that will be kept in a database where upon their next login will allow them to enter without username or password
+
+## Organizer
 -----------------------------------------------------------------------------------------------------------------------------
 | User Story ID | Description                                                                                          | Implementation |
 | ------------- | ---------------------------------------------------------------------------------------------------- | ------------ |
