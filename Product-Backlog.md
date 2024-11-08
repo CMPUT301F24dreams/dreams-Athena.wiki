@@ -58,9 +58,9 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 03.07.01   | As an administrator I want to remove facilities that violate app policy                               |        3      |        high      |
 
 ## Implementation
-| User Story ID | Description                                                                                          | Implementation |
-| ------------- | ---------------------------------------------------------------------------------------------------- | -------------- |
-| US 01.01.01   | As an entrant, I want to join the waiting list for a specific event                                  |  123
+| User Story ID | Implementation                                                                                      |
+| ------------- | ---------------------------------------------------------------------------------------------------- |
+| US 01.01.01   | As an entrant, I want to join the waiting list for a specific event                                  | 
 | US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event                                  |          
 | US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app|
 | US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile 
