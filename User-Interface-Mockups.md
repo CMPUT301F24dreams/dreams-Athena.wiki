@@ -7,4 +7,6 @@ Image:![UI mockup](https://github.com/user-attachments/assets/a3fa7106-f1c0-41e1
 
 
 ## Updated User Storyboard
-Image Link: ![download](https://github.com/user-attachments/assets/4cd1e9a8-65c4-4dd3-bb31-78d5c916db83)
+Image Link: ![User Storyboard](https://github.com/user-attachments/assets/e35eca1b-2e50-4579-a8b3-9ea2efdd57af)
+
+
