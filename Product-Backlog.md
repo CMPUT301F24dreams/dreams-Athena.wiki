@@ -63,10 +63,10 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 01.01.01   | As an entrant, I want to join the waiting list for a specific event  | Users can scan a QR code that will take them to a page that will allow them to join a waitlist for the lottery system
 | US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event| Users can click on an event and can press the leave button          
 | US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app| Upon a brand new device ID, users will be given a page to enter all their information
-| US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile 
-| US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience
-| US 01.03.02   |As an entrant I want remove profile picture if need be
-| US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet
+| US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile | Users will have a profile page that they can readily update by presses the edit buttons
+| US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience | Users can press edit profile picture, and their android gallery will be pulled up
+| US 01.03.02   |As an entrant I want remove profile picture if need be | Users can press a delete button to remove the current profile picture
+| US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet| When there is no profile picture or current profile picture is deleted, a profile picture will be generated using the first letter of their first name
 | US 01.04.01   | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery)
 | US 01.04.02   | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery)
 | US 01.04.03   | As an entrant I want to opt out of receiving notifications from organizers and admin 
