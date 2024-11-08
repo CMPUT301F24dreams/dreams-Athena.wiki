@@ -1,6 +1,7 @@
 ## Updated User Storyboard
 Image Link: [User Storyboard](https://github.com/user-attachments/assets/e35eca1b-2e50-4579-a8b3-9ea2efdd57af)
 ![User Storyboard](https://github.com/user-attachments/assets/e35eca1b-2e50-4579-a8b3-9ea2efdd57af)
+
 ## Updated UI Mockup
 ![UI mockup(updated)](https://github.com/user-attachments/assets/af6de419-5983-4f55-b4a0-901b481890a3)
 
