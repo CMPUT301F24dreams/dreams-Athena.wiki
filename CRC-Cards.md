@@ -8,12 +8,7 @@
 # UserProfile
 | **Responsibilities**               | **Collaborators**            |
 |-------------------------------------|-------------------------------|
-| Store the current user's personal information such as name, email, phone and profile picture | Entrant, Admin, Organizer |
-
-# User
-| **Responsibilities**      | **Collaborators**            |
-|---------------------------|------------------------------|
-|Parent class which represent a general user of the application| Entrant, Admin, Organizer|
+| Store the current user's personal information such as name, email, phone and profile picture. Parent class which represent a general user of the application| Entrant, Admin, Organizer |
 
 # Activities for Different Types of Users:
 --------------------------------------------------------------------
