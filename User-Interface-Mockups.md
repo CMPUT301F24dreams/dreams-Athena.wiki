@@ -1,5 +1,5 @@
 ## Updated User Storyboard
-Image Link: Image Link: [User Storyboard](https://github.com/user-attachments/assets/e35eca1b-2e50-4579-a8b3-9ea2efdd57af)
+Image Link: [User Storyboard](https://github.com/user-attachments/assets/e35eca1b-2e50-4579-a8b3-9ea2efdd57af)
 ![User Storyboard](https://github.com/user-attachments/assets/e35eca1b-2e50-4579-a8b3-9ea2efdd57af)
 
 ## User Storyboard
