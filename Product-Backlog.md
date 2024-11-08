@@ -56,3 +56,5 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 03.05.01   | As an administrator, I want to be able to browse profiles                                             |       1      |          low    |
 | US 03.06.01   | As an administrator, I want to be able to browse images                                               |       1       |         low     |
 | US 03.07.01   | As an administrator I want to remove facilities that violate app policy                               |        3      |        high      |
+
+##Implementation
