@@ -5,22 +5,22 @@ The following represents a backlog of the Event Lottery Application. This backlo
 
 | User Story ID | Description                                                                                          | Story Points | Risk Level   |
 | ------------- | ---------------------------------------------------------------------------------------------------- | ------------ | ------------ |
-| US 01.01.01   | As an entrant, I want to join the waiting list for a specific event so I can get an invite to an event I am interested in          |1              | high            |
-| US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event if I am suddenly unable to make it|  1             |   high             |
-| US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app so that the information on my invitation is accurate and so I can distinguish myself from others|  2            |  High            |
-| US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile so I can accurately display my identity|     1         | medium             |
-| US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience and so I can distinguish myself from others |    1          |    low          |
+| US 01.01.01   | As an entrant, I want to join the waiting list for a specific event          |1              | high            |
+| US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event|  1             |   high             |
+| US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the apps|  2            |  High            |
+| US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile|     1         | medium             |
+| US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience |    1          |    low          |
 | US 01.03.02   | As an entrant I want remove profile picture if I no longer want my current one |   1           | low             |
-| US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet so I will always have a profile picture |    2          | low             |
-| US 01.04.01   | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery) so I can always know if I get a invitation to an event I am interested in |      2        | low              |
-| US 01.04.02   | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery) so I know that I did not get invited to an event   |      2        |   low           |
+| US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet |    2          | low             |
+| US 01.04.01   | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery)|      2        | low              |
+| US 01.04.02   | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery)|      2        |   low           |
 | US 01.04.03   | As an entrant I want to opt out of receiving notifications from organizers and admins so I don't receive more notifications than I want to              |       1       | low              |
-| US 01.05.01   | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up as the previous invitee will no longer attend and I still want to attend | 1              | medium             | 
-| US 01.05.02   | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event as I want to attend the event|    1          |              high |
-| US 01.05.03   | As an entrant I want to be able to decline an invitation when chosen to participate in an event in case I can no longer attend|      1        |   medium           |
-| US 01.06.01   | As an entrant I want to view event details within the app by scanning the promotional QR code so I know all the details of the event I'm interested in        |      3        |  low            |
+| US 01.05.01   | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up 1              | medium             | 
+| US 01.05.02   | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event|    1          |              high |
+| US 01.05.03   | As an entrant I want to be able to decline an invitation when chosen to participate in an event|      1        |   medium           |
+| US 01.06.01   | As an entrant I want to view event details within the app by scanning the promotional QR code|      3        |  low            |
 | US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code |     3         |    low          |
-| US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password so I don't have to login everytime|       2       |   low          |
+| US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password|       2       |   low          |
 
 ## Role: Organizer
 
