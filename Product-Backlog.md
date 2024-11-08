@@ -67,14 +67,14 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience | Users can press edit profile picture, and their android gallery will be pulled up
 | US 01.03.02   |As an entrant I want remove profile picture if need be | Users can press a delete button to remove the current profile picture
 | US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet| When there is no profile picture or current profile picture is deleted, a profile picture will be generated using the first letter of their first name
-| US 01.04.01   | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery)
-| US 01.04.02   | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery)
-| US 01.04.03   | As an entrant I want to opt out of receiving notifications from organizers and admin 
-| US 01.05.01   | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up 
-| US 01.05.02   | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event 
-| US 01.05.03   | As an entrant I want to be able to decline an invitation when chosen to participate in an event      
-| US 01.06.01   | As an entrant I want to view event details within the app by scanning the promotional QR code         
-| US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code                    
-| US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password 
+| US 01.04.01   | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery) | A notification system that runs on a loop and will send a notification out when there is an appropriate change detected in the current database
+| US 01.04.02   | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery) | Same as above
+| US 01.04.03   | As an entrant I want to opt out of receiving notifications from organizers and admin  | User profiles will have a notifications setting that lets them choose what notifications they want to receive 
+| US 01.05.01   | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up | If any user declines their invitation the system will run the lottery system to choose another user
+| US 01.05.02   | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event| A user will be given a notification with an option to accept or decline, they will also have an alerts tab that keeps each invite that they can accept/decline
+| US 01.05.03   | As an entrant I want to be able to decline an invitation when chosen to participate in an event| Same as above
+| US 01.06.01   | As an entrant I want to view event details within the app by scanning the promotional QR code| A QR code will be linked to an events page that display the details of the event         
+| US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code| When Users scan a QR code, a event page with a join waitlist button will appear alongside event details                    
+| US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password| A device ID will be taken the first time a user opens the app that will be kept in a database where upon their next login will allow them to enter without username or password
 -----------------------------------------------------------------------------------------------------------------------------
 
