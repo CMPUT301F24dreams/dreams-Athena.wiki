@@ -5,10 +5,10 @@ The following represents a backlog of the Event Lottery Application. This backlo
 
 | User Story ID | Description                                                                                          | Story Points | Risk Level   |
 | ------------- | ---------------------------------------------------------------------------------------------------- | ------------ | ------------ |
-| US 01.01.01   | As an entrant, I want to join the waiting list for a specific event                                  |1              | high            |
-| US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event                                  |  1             |   high             |
+| US 01.01.01   | As an entrant, I want to join the waiting list for a specific event so I can get an invite to an event I am interested in          |1              | high            |
+| US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event if I am suddenly unable to make it|  1             |   high             |
 | US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app |  2            |  High            |
-| US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile |     1         | medium             |
+| US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile so I can accurately display my identity|     1         | medium             |
 | US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience                   |    1          |    low          |
 | US 01.03.02   | As an entrant I want remove profile picture if need be                                               |   1           | low             |
 | US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet. |    2          | low             |
