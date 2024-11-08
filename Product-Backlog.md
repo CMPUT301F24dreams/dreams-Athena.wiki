@@ -78,7 +78,7 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code| When Users scan a QR code, a event page with a join waitlist button will appear alongside event details                    
 | US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password| A device ID will be taken the first time a user opens the app that will be kept in a database where upon their next login will allow them to enter without username or password
 
-## Organizer
+### Organizer
 -----------------------------------------------------------------------------------------------------------------------------
 | User Story ID | Description                                                                                          | Implementation |
 | ------------- | ---------------------------------------------------------------------------------------------------- | ------------ |
@@ -100,3 +100,15 @@ The following represents a backlog of the Event Lottery Application. This backlo
 | US 02.07.02   | As an organizer I want to send notifications to all selected entrants   | Above
 | US 02.07.03   | As an organizer I want to send a notification to all canceled entrants  | Above
 
+### Admin
+----------------------------------------------------------------------------------------------------
+| User Story ID | Description                                                                                          |  Implementation |
+| ------------- | ---------------------------------------------------------------------------------------------------- | ------------ |
+| US 03.01.01   | As an administrator, I want to be able to remove events                                               |
+| US 03.02.01   | As an administrator, I want to be able to remove profiles                                             |
+| US 03.03.01   | As an administrator, I want to be able to remove images                                               | 
+| US 03.03.02   | As an administrator, I want to be able to remove hashed QR code data                                  | 
+| US 03.04.01   | As an administrator, I want to be able to browse events                                               | 
+| US 03.05.01   | As an administrator, I want to be able to browse profiles                                             | 
+| US 03.06.01   | As an administrator, I want to be able to browse images                                               |  
+| US 03.07.01   | As an administrator I want to remove facilities that violate app policy                               |  
