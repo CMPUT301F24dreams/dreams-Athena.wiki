@@ -59,20 +59,28 @@ Ahmed Shittu
 - Debugging
 - Finished more user stories
 - UI mock up
+- UI touch ups
+- made facility model test
+- small amount of UML
 
 Eric Jiang
 - Finished more user stories
 - Finished Story board
 - Ui touch ups
 - Small amount of UML
+- UI mockup
 
 David Gong
 - Debugging
 - Finished more user stories
+- Made majority of Unit test
 
 Daman Singh Batra
 - Got geolocation to work
+- made QR generation logic
+
 
 Sean Carson
 - Finished notifications
 - Majority of UML
+- Debugging
