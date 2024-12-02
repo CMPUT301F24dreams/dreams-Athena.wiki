@@ -47,3 +47,32 @@ UI stuffs and Functionalities
 Tests and Functionalities
 - Roger Chau (QR Code)
 - David Gong
+
+## Project Part 4
+
+Roger Chau
+- Refactored code
+- Wrote tests
+- Debugging
+
+Ahmed Shittu
+- Debugging
+- Finished more user stories
+- UI mock up
+
+Eric Jiang
+- Finished more user stories
+- Finished Story board
+- Ui touch ups
+- Small amount of UML
+
+David Gong
+- Debugging
+- Finished more user stories
+
+Daman Singh Batra
+- Got geolocation to work
+
+Sean Carson
+- Finished notifications
+- Majority of UML
