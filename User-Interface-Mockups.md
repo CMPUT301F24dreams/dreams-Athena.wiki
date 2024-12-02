@@ -6,6 +6,8 @@ Image Link: ![User Storyboard (5)](https://github.com/user-attachments/assets/e5
 ## Updated User Storyboard
 Image Link: ![User Storyboard (2)](https://github.com/user-attachments/assets/1c4a0841-b027-43cf-b754-f48a38774d0a)
 
+## Final UI Mockup
+Image Link: ![UI mockup@2x](https://github.com/user-attachments/assets/138cfeeb-16e1-4cca-82e4-8e1878cb8b82)
 
 
 ## Updated UI Mockup
