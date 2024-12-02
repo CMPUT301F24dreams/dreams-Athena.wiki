@@ -38,7 +38,7 @@
 ## Project Part 3
 Database and Functionalities
 - Daman Singh Batra
-- Roger Chau (Firebase Rules and Security)
+- Roger Chau
 
 UI stuffs and Functionalities
 - Ahmed Shittu
@@ -54,6 +54,7 @@ Roger Chau
 - Refactored code
 - Wrote tests
 - Debugging
+- Event Creation Checks
 
 Ahmed Shittu
 - Debugging
@@ -78,7 +79,6 @@ David Gong
 Daman Singh Batra
 - Got geolocation to work
 - made QR generation logic
-
 
 Sean Carson
 - Finished notifications
